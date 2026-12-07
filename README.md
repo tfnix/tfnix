@@ -1,7 +1,12 @@
+
+
+
+## Hi there 👋
+
+<!--
+
+
 AI inferring names.....niceeeeeee!!
-
-
-
 ```js
   const hasCheckedOut = Boolean(
     raw?.check_out ||
@@ -15,10 +20,7 @@ AI inferring names.....niceeeeeee!!
 
 ```
 
-<!--
 
-
-## Hi there 👋
 
 **tfnix/tfnix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
