@@ -1,3 +1,9 @@
+
+## Hi there 👋
+
+
+<!--
+
 ```
   sqlMessage: "Can't create database 'tenant_reservesys'; database exists",
 ```
@@ -7,9 +13,6 @@ O_o o_O OO oo <br>
 💥
 
 
-<!--
-
-## Hi there 👋
 
 
 AI inferring names.....niceeeeeee!!
