@@ -1,8 +1,19 @@
 
-## Hi there 👋
+
+```bash
+
+Database error: ReferenceError: pool is not defined             <---- 😅😅😅
+    at /home/user1/prog/multi_tenancy/server.js:327:20
+
+
+```
 
 
 <!--
+
+## Hi there 👋
+
+
 
 ```
   sqlMessage: "Can't create database 'tenant_reservesys'; database exists",
