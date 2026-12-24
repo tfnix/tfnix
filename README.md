@@ -1,17 +1,14 @@
 
 
-```bash
-😇
-
-```
 
 
-<!--
+
+
 
 ## Hi there 👋
 
 
-
+<!-- 
 ```
   sqlMessage: "Can't create database 'tenant_reservesys'; database exists",
 ```
