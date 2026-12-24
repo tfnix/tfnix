@@ -2,9 +2,7 @@
 
 ```bash
 
-Database error: ReferenceError: pool is not defined             <---- 😅😅😅
-    at /home/user1/prog/multi_tenancy/server.js:327:20
-
+💥
 
 ```
 
