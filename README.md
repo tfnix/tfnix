@@ -2,13 +2,15 @@
 
 
 
-
-
-
-## Hi there 👋
+> "O que não pode permanecer no tempo deixa ao menos um rastro luminoso para quem soube contemplá-lo" <br>
+_Helena de Troia entrega seu manto e véu a Fausto antes de partir para o mundo das sombras - de Perséfone. (Fausto/Goethe)_
 
 
 <!-- 
+## Hi there 👋
+
+
+
 ```
   sqlMessage: "Can't create database 'tenant_reservesys'; database exists",
 ```
